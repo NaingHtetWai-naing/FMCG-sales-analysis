@@ -17,7 +17,7 @@ The goal of this analysis is to transform raw retail transactions into actionabl
 ## 📁 Repository Structure
 ```text
 ├── data/
-│   └── supermarket_sales.csv         # 50,000-row transactional dataset
+│   └── supermarket_sales.xlsx         # 50,000-row transactional dataset
 ├── sql_scripts/
 │   ├── fmcg_analysis.sql         # Core financial metrics
 └── README.md                         # Project documentation
